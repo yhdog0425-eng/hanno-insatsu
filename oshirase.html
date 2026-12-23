@@ -34,6 +34,10 @@
     background: #eaf1fe; color: var(--accent); font-weight: bold;
   }
   .tag.new { background: #fdecea; color: var(--new); }
+  /* 何についてのお知らせか（右上）。「印刷関連」「印鑑・ゴム印関連」「印刷・ゴム印 共通」。色は1色（12/23 本人） */
+  .bunya { margin-left: auto; font-size: 13px; font-weight: bold; padding: 2px 12px; border-radius: 6px; color: #fff; background: #6b7785; white-space: nowrap; }
+  .meta { flex-wrap: wrap; } .meta span { white-space: nowrap; }
+  @media (max-width: 480px) { .bunya { order: -1; margin-left: calc(100% - 11.5em); width: 11.5em; box-sizing: border-box; text-align: center; } }
   .post h2 { margin: 8px 0 12px; font-size: 18px; }
   .post ul { margin: 0; padding-left: 1.2em; }
   .post li { margin-bottom: 6px; }
@@ -60,7 +64,7 @@
 <main class="wrap">
 
   <article class="post">
-    <div class="meta"><span class="tag new">NEW</span><span class="tag">ご案内</span><span>2026年12月24日</span></div>
+    <div class="meta"><span class="tag new">NEW</span><span class="tag">ご案内</span><span>2026年12月24日</span><span class="bunya">印刷・ゴム印 共通</span></div>
     <h2>メールアドレスが変わります</h2>
     <p>2027年1月5日（火）から、メールアドレスを次のとおり変更いたします。アドレス帳のご登録の変更をお願いいたします。</p>
     <table>
@@ -71,7 +75,7 @@
   </article>
 
   <article class="post">
-    <div class="meta"><span class="tag new">NEW</span><span class="tag">ご案内</span><span>2026年12月24日</span></div>
+    <div class="meta"><span class="tag new">NEW</span><span class="tag">ご案内</span><span>2026年12月24日</span><span class="bunya">印刷関連</span></div>
     <h2>校正が無料になります</h2>
     <p>2027年1月5日（火）のご注文から、校正を無料にさせていただきます。</p>
     <ul>
